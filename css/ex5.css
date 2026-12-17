@@ -10,11 +10,11 @@
     
     --textcolor:rgb(134, 148, 255);
     --textcolor_l:rgba(88, 145, 219, 0.3);
-    --textcolor_d:rgb(17, 74, 56);
+    --textcolor_d:rgb(164, 229, 209);
     --textcolor_h:rgb(55, 49, 138);
-    --textshadow:rgba(60, 42, 28, 0.5);
+    --textshadow:rgba(105, 115, 170, 0.5);
 
-    --swiper-theme-color:rgb(108, 131, 221);
+    --swiper-theme-color:rgb(164, 229, 209);
 }
 
 body{
